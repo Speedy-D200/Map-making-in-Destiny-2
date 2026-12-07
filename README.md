@@ -10,7 +10,7 @@ ___
 
 *photo of the EDZ Trosland square area, near the initial landing zone*
 
-We will do this by taking a looking at why this kind of research, what kind of data we will be looking at, how we will be collecting the data, how we will be recording the data, attaching visual recordings to our findings. These will be recorded in the following folders, with any attached images and documents withing the folder's themselves:
+We will conduct a trail of using classical methods of mapping to perform a site survey of an sub area of Destiny 2's EDZ, The Widows Court. In this, we will be taking a looking at why this kind of method, what kind of data we will be looking at, how we will be collecting the data, how we will be recording the data, attaching visual recordings to our findings. These will be recorded in the following folders, with any attached images and documents withing the folder's themselves:
 
 
 | **Folder name** | **What's in the folder** |
