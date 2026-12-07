@@ -7,6 +7,7 @@
 ___
 
 <img width="1600" height="900" alt="Destiny2 EDZ Trosland 1" src="https://github.com/user-attachments/assets/eb795f26-55aa-400b-a33b-03366ad9a092" />
+
 *photo of the EDZ Trosland square area, near the initial landing zone*
 
 We will do this by taking a looking at why this kind of research, what kind of data we will be looking at, how we will be collecting the data, how we will be recording the data, attaching visual recordings to our findings. These will be recorded in the following folders, with any attached images and documents withing the folder's themselves:
