@@ -16,6 +16,6 @@ We will do this by taking a looking at why this kind of research, what kind of d
 | Recording |Finally, the map itself |
 | Reflection |I have also added a section for my own reflections on the process, my failures, my pain points with this project, and some cool moments during the process |
 
-## A brief summary of Archeogaming
+___
 
-Archeogaming can be defined as the process of applying archeological methods and systems to game based digital spaces. As an avid story enthusiast, with a particular interest in environmental story telling, I found the pursuit of 
+<img width="1600" height="900" alt="Destiny2 EDZ Trosland 1" src="https://github.com/user-attachments/assets/eb795f26-55aa-400b-a33b-03366ad9a092" />
