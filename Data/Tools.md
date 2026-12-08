@@ -48,3 +48,28 @@ First what, It has to be pointed at a target. As you can see in the image, there
 
 Again, because this doesn't use normal degrees for measurement, we have to pull out our formula for turning numbers into degrees, Degrees= $(x*10)/360$ 
 
+___
+
+## MIDA Multi Tool
+
+<img width="1917" height="1015" alt="Screenshot 2026-12-08 120323" src="https://github.com/user-attachments/assets/8c92013c-6d4a-4ae7-b252-b1b87872c319" />
+
+MIDA Multi Tool is a semi automatic carbine rifle, and was designed for survival in highly dangerous environments. With many built in survival features, it comes equipped with a decent compass, which is what we will be using in this site survey. 
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 105046" src="https://github.com/user-attachments/assets/9eb0a3da-2b6e-406b-a851-a29841ccbb1f" />
+
+As seen in this photo, there are two little hands that point to north and south on the scope. this is extremely useful, because we can take this, and apply a compass overlay to see the cardinal direction of
+where we are pointing. This is super super handy, and saves us having to do the math required to use DARCI's compass to measure direction.
+
+<img width="537" height="587" alt="Screenshot 2026-12-08 105140" src="https://github.com/user-attachments/assets/bc21d38c-ea35-4afd-a9ff-3ba01098766c" />
+
+Here we see a smaller compass on the side of the gun, that can also be used to get north via the little triangle in the bottom right. However, this is ineffective compared to the main compass on the scope, but thought it was a detail worth sharing.
+
+___
+
+## Summary
+
+So for our tools we are going to be using DARCI to get distance and elevation, and because it would be more accurate, we are going to be using MIDA multi tool to measure direction. Using this plus mapping methods we can get a rudimentary map.
+
+
+
