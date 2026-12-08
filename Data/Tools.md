@@ -35,12 +35,18 @@ The gun has two neat features that apply to our tool needs, both come from when 
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 104700" src="https://github.com/user-attachments/assets/9ef44d7f-1948-419a-81ff-5b732196747d" />
 
-Fig 1. This is a semi functional compass, with reading going from 0-9. So it doesn't come with traditional cardinal North, East, South, and West, however, from what we can gather
+**Fig 1.** This is a semi functional compass, with reading going from 0-9. So it doesn't come with traditional cardinal North, East, South, and West, however, from what we can gather
 it still follows cardinal logic, where every point on the dial comes back around based on your direction. North Appears to be 2.5, East is 5, South is 7.5, and West is 0. This way
 we can take the number and get an approximate direction based on it's cardinal counterparts. Using some simple math, if we multiply by 10, to move the decimal place so it's N=25, E=50,
 S=75, and W=100 (because we are going to assume 0 is actually 10), then we get a ratio of 100 over 360 to give us an approximate direction for the reading. There are other compasses, on
 other guns in Destiny 2, and we will be discussing those too. 
 
-Fig 2. This is measure our distance from the target in meters, with a hard cap of 150m of distance. This however, is the ONLY method of measuring distance in Destiny 2
+**Fig 2.** This is measure our distance from the target in meters, with a hard cap of 150m of distance. This however, is the ONLY method of measuring distance in Destiny 2, so this limits 
+what, where, and how we measure distance. First what, It has to be pointed at a target. As you can see in the image, there is nothing in the meters marking because the gun is pointing at
+the ground. if we point it at a target, as you will see in an example measurement, we get the distance. This means we need to be able to control where the target is to get readings on what
+we want to measure, and the easiest way to do this is through another player. Now this cannot be a friendly player, as in earlier tests, we tried measuring distance in another area of the EDZ,
+but couldn't get reliable readings due to being unable to use players as measurements, and the game's combatant AI being very uncooperative as to where they would stand, and would even refuse 
+to stand still for a good reading. Thus, we must take measurements in an area where we can have players be the enemy target, meaning it would have to take place in one of the Player versus player
+areas. Because i wanted to see
 
 
