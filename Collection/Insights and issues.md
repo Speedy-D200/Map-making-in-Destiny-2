@@ -28,4 +28,21 @@ Example of Fallen debris and grafiti
 
 Looking as well at the European Architecture, we can take the context clues from the German writing and the German panzer tank in the rubble, that the EDZ is somewhere in old Germany. We can see how the Cabal invasion impacted the land by the various scattered debris and terrain shifting, as evident by the roads and their condition, as well as the additional destruction of surrounding buildings. Another insight is that this area of Germany was already in ruins and collapsing's before the cabal arrived. As seen by the moss on some of the rubble, and the state of the abandoned cars vehicles and trucks, that the EDZ had long since been void of human presence even before the invasion. We learn about this in artifacts and stories gathered throughout the game itself, but we know the Fallen invaded long before the cabal came into the solar system. 
 
+## The What and The Why
+
+When taking a look at the map data we gathered, we can extract some key pieces of information about the Widows Court, including what and why the spaces were used. Let's start by examining the use of space by the original Germans of the area. 
+
+**Humanity**
+
+This would've been a town like any other German town. Through the abandoned vehicles and the large church, that this would have been a very active area of commerce and travel. Due to the age of some of these structures, as is evidence by the natural decay of some of the buildings and materials, it is a wonder to see these structures survived up until this point in the game. Sadly, we do not have exact dates for the years in which destiny 2 takes place, but we are easily hundreds upon hundreds of year into the future. Now we must consider the events of the Collapse of humanity, where forces from outside our solar system first laid waste to humanity, and their impact. We can see from the cutoff road, the massive amounts of rubble and sediment build up in the area, that there would have been massive terrain shifts during the collapse, maybe large objects setting down from orbit, weapons of mass destruction or some other sci-fi event that would have shifted the terrain in such a major way. This is shown mainly in the gap that made a river right behind the Church, where roads appeared to have once been that would have connected the chapel to the residence on the other side. However, this may have been an existing river, but we cannot be certain without taking ground samples, which unfortunately is impossible in Destiny 2's limited access to tool and being in the digital space. 
+
+Another group to look at briefly is the Fallen who came during the Collapse of humanity
+
+**Fallen**
+
+As discussed earlier, the fallen came to earth in pursuit of the Traveler, and waged war against humanity for becoming chosen by the Traveler. With this in mind, we can assume that some of the destruction in the area of the Widows Court was impacted by the Fallen wars. Unfortunately, there are only a few example of their presence in this part of the EDZ, the first being some areas with their graffiti on some of the walls, another being one of their spider tanks in the rubble of a building, and the last being a storage container near the tank. Otherwise most of the damage in the area was done by the Cabal. 
+
+**Cabal**
+
+We can see the biggest impact from this faction by the massive structure to the south of the area, with battlements, and entire landing ship, and beachfronts with supplies and crates scattered everywhere. Many ruined buildings on this side contain artifacts of Cabal origin, as shown in the images bellow. Their presence here is a recent event, as follows the story of the Red war in Destiny 2. At it's core, the Cabal came a-conquering, and Humanity was it's target. We can see from their impressive structure and domination of the landscape that this was an overwhelming force, with countless resources at it's disposal. We directly attribute some of the more recent destruction in the area, such as nearby collapsed buildings that now hold Cabal infrastructure, that they are responsible for a lot of the damage in the area and a lot of the ruins. 
 
