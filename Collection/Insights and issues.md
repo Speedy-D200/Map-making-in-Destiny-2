@@ -46,3 +46,7 @@ As discussed earlier, the fallen came to earth in pursuit of the Traveler, and w
 
 We can see the biggest impact from this faction by the massive structure to the south of the area, with battlements, and entire landing ship, and beachfronts with supplies and crates scattered everywhere. Many ruined buildings on this side contain artifacts of Cabal origin, as shown in the images bellow. Their presence here is a recent event, as follows the story of the Red war in Destiny 2. At it's core, the Cabal came a-conquering, and Humanity was it's target. We can see from their impressive structure and domination of the landscape that this was an overwhelming force, with countless resources at it's disposal. We directly attribute some of the more recent destruction in the area, such as nearby collapsed buildings that now hold Cabal infrastructure, that they are responsible for a lot of the damage in the area and a lot of the ruins. 
 
+*Cabal generator inside of the ruined Church*
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/ffffe2b1-2b51-40f9-8c53-50673922aa61" />
+
+
