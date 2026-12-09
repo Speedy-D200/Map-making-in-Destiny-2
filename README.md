@@ -3,7 +3,7 @@
 ## Introduction
   Well, here it is, the amalgamation of my personal project. This document contains the trails and errors, as well as the successes and insights, of applying archeogaming in my favorite game, Destiny 2. In this repository, we'll discuss the questions of: 
   
-**is it possible to use classical methods of mapping in digital spaces.**
+**Is it possible to use classical methods of mapping in digital spaces?**
 ___
 
 <img width="1600" height="900" alt="Destiny2 EDZ Trosland 1" src="https://github.com/user-attachments/assets/eb795f26-55aa-400b-a33b-03366ad9a092" />
