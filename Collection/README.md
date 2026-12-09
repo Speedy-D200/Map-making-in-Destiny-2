@@ -12,5 +12,6 @@ ___
 |---|---|
 | CVS | This Document holds the raw data entry for the site survey of the Widows Court |
 | Images | This is just a photo dump of the measurement we took to get the readouts for the data collection |
+| Insights and Issues| We go over some of the issues in collecting and some insights from my obersvations |
 
 <img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/bf96c391-689c-486d-b69e-39a903181716" />
