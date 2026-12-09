@@ -18,8 +18,7 @@ We will conduct a trail of using classical methods of mapping to perform a site 
 | Why |This will be a deep dive into the logic behind what we're doing, as well as some sources that guided my process |
 | Data |This will hold the tools used in recording the data, the breakdown of the method used to record the data, and how this was impacted by the nature of our tools |
 | Collection |This will be the main findings, with some insights on the collection process |
-| Recording |Finally, the map itself |
-| Reflection |I have also added a section for my own reflections on the process, my failures, my pain points with this project, and some cool moments during the process |
+| Reflection |Finally a section for my own reflections on the process, my failures, my pain points with this project, and some cool moments during the process |
 
 ___
 
