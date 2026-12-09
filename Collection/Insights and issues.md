@@ -6,7 +6,6 @@ So the main issue we ran into was having to dial in readings from my initial tes
 
 The other issue was data entry. It took a lot of time to compile the data all together, and there was no way to speed it up due to the nature of manual data entry into excel. Having a formula for converting DARCI to Degrees was super helpful and saved a lot of time.  
 
-___
 
 ## Insights
 
@@ -14,4 +13,18 @@ Insights. Seeing how many objects and major pieces of terrain are influenced by 
 
 For context, the Cabal is a highly militarized alien faction with hearts set on conquest throughout the universe. They found earth in the path of their conquest, and began an invasion on the planet. The Fallen, or Eliksni faction is a group of scavengers that once worshiped the god of light in the Destiny 2 universe. After being abandoned by this god, they perused it across the galaxy where it settled upon the home of humanity. In their anger and jealousy towards humanity for being chosen by the Traveler (the god of light), they chose to use their entire warband to lay waste to the remnants of humanity.   
 
-The Widows court is a great place to see where these two alien factions and the remnants of European society all clashed. Certain spots such as the Fallen Walker vs Cabal Drop pod, it tells a very visual story of the feud between the Fallen and Cabal for control over the territory here. As mentioned before however, you can see how much of an influence the Cabal have on this olde 
+The Widows court is a great place to see where these two alien factions and the remnants of European society all clashed. Certain spots such as the Fallen Walker vs Cabal Drop pod, it tells a very visual story of the feud between the Fallen and Cabal for control over the territory here. As mentioned before however, you can see how much of an influence the Cabal have on the EDZ and it's inhabitants. Most of the major points of interest contain some level of Cabal infrastructure. Even the skyline is overpowered by a large landing base for cabal ( as seen in the following image )
+
+Example of skyline and Cabal Architeure
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 105957" src="https://github.com/user-attachments/assets/f15c1384-a98f-4393-a228-54f0bf6a0bbb" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 105645" src="https://github.com/user-attachments/assets/f0d6a8a3-e6a5-4d08-b70d-53ee7ea9bb0d" />
+
+
+Example of Fallen debris and grafiti
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 105834" src="https://github.com/user-attachments/assets/cd5a1d51-f1e7-4748-9b63-263c959d2758" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-08 105815" src="https://github.com/user-attachments/assets/29afe346-7470-4619-8bbb-1a39401007ac" />
+
+
+Looking as well at the European Architecture, we can take the context clues from the German writing and the German panzer tank in the rubble, that the EDZ is somewhere in old Germany. We can see how the Cabal invasion impacted the land by the various scattered debris and terrain shifting, as evident by the roads and their condition, as well as the additional destruction of surrounding buildings. Another insight is that this area of Germany was already in ruins and collapsing's before the cabal arrived. As seen by the moss on some of the rubble, and the state of the abandoned cars vehicles and trucks, that the EDZ had long since been void of human presence even before the invasion. We learn about this in artifacts and stories gathered throughout the game itself, but we know the Fallen invaded long before the cabal came into the solar system. 
+
+
