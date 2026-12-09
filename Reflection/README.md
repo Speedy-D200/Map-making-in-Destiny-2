@@ -16,6 +16,8 @@ The data entry, although not as extensive as i would've like it to be, did teach
 
 I feel like the concept of the project was strong, but the application was more time consuming than i had reasonable time for. I feel like we only scratched the surface of what could be possible with Archaeogaming in the Destiny 2 universe. I feel like it is possible to use the classic archaeological method of mapping in digital spaces, BUT there are many more tools that would give a more in depth analysis and more data layers to examine the history of gaming digital spaces. Overall, alot of my research was in the actual data collection with the tools, but the data would have been alot more useful and interperative if we could have made a map of the area itself.
 
+
+
 ## Conclusion
 
 Yes, it is possible to use classical methods of Archaeology in digital spaces. But through applying more of the Archaeological process, making more insights using more layers of data, and applying a better understanding of other tools in tandem with improvised tools, we could have collected more and interpreted more data and shown more insights.
