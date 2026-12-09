@@ -24,6 +24,7 @@ Example of Fallen debris and grafiti
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 105834" src="https://github.com/user-attachments/assets/cd5a1d51-f1e7-4748-9b63-263c959d2758" />
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 105815" src="https://github.com/user-attachments/assets/29afe346-7470-4619-8bbb-1a39401007ac" />
 
+## Environment notes
 
 Looking as well at the European Architecture, we can take the context clues from the German writing and the German panzer tank in the rubble, that the EDZ is somewhere in old Germany. We can see how the Cabal invasion impacted the land by the various scattered debris and terrain shifting, as evident by the roads and their condition, as well as the additional destruction of surrounding buildings. Another insight is that this area of Germany was already in ruins and collapsing's before the cabal arrived. As seen by the moss on some of the rubble, and the state of the abandoned cars vehicles and trucks, that the EDZ had long since been void of human presence even before the invasion. We learn about this in artifacts and stories gathered throughout the game itself, but we know the Fallen invaded long before the cabal came into the solar system. 
 
